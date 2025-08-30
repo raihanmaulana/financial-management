@@ -1,7 +1,7 @@
 @extends('layouts.account')
 
 @section('title')
-     Uang Masuk - UANGKU
+     Uang Masuk - FM by Raihan M
 @stop
 
 @section('content')

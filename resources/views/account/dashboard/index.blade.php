@@ -1,7 +1,7 @@
 @extends('layouts.account')
 
 @section('title')
-    Dashboard - UANGKU
+    Dashboard - FM by Raihan M
 @stop
 
 @section('content')

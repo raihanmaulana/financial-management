@@ -1,7 +1,7 @@
 @extends('layouts.account')
 
 @section('title')
-    Tambah Kategori Uang Masuk - UANGKU
+    Tambah Kategori Uang Masuk - FM by Raihan M
 @stop
 
 @section('content')

@@ -1,7 +1,7 @@
 @extends('layouts.account')
 
 @section('title')
-    Edit Kategori Uang keluar - UANGKU
+    Edit Kategori Uang keluar - FM by Raihan M
 @stop
 
 @section('content')

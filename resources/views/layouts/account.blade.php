@@ -73,7 +73,7 @@
         <div class="main-sidebar sidebar-style-2">
             <aside id="sidebar-wrapper">
                 <div class="sidebar-brand">
-                    <a href="index.html"><i class="fas fa-gem" style="font-size: 18px"></i> <span style="font-size: 17px;"> UANGKU </span><span style="font-size: 10px;">BETA</span></a>
+                    <a href="index.html"><i class="fas fa-gem" style="font-size: 18px"></i> <span style="font-size: 17px;"> FM by Raihan M </span>
                 </div>
                 <div class="sidebar-brand sidebar-brand-sm">
                     <a href="index.html"><i class="fa fa-gem"></i></a>
@@ -106,11 +106,11 @@
                     </li>
                 </ul>
 
-                <div class="mt-4 mb-4 p-3 hide-sidebar-mini">
+                <!-- <div class="mt-4 mb-4 p-3 hide-sidebar-mini">
                     <a href="" class="btn btn-primary btn-lg btn-block btn-icon-split">
                         <i class="fab fa-github"></i> GITHUB
                     </a>
-                </div>        </aside>
+                </div>        </aside> -->
         </div>
 
         <!-- Main Content -->
@@ -120,7 +120,7 @@
 
         <footer class="main-footer" style="border-top: 3px solid #6777ef;background-color: #ffffff;margin-bottom: -20px">
             <div class="footer-left">
-                © <strong>UANGKU</strong> 2019. Hak Cipta Dilindungi.
+                © <strong>Raihan Maulana Financial Management</strong> 2025. Hak Cipta Dilindungi.
             </div>
             <div class="footer-right">
 
